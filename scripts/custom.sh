@@ -11,14 +11,6 @@ set -e
 #    )                                                     \
 #"
 
-# dynr
-git clone https://github.com/mhunter1/dynr.git
-cd dynr
-./configure
-make clean install
-cd ..
-rm -rf dynr
-
 # Directories
 DEFAULT_USER=${DEFAULT_USER:-"rstudio"}
 
