@@ -6,17 +6,11 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 # jeksterslab/dynr-rocker
 
 <!-- badges: start -->
-
-[![Docker Build and Push dynr-rocker \[multi\]
-(Daily)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-daily-multi-dynr-rocker.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-daily-multi-dynr-rocker.yml)
-[![Docker Build and Push
-\[multi\]](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-multi.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-multi.yml)
-[![Make
-Project](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml)
-[![Non-ASCII
-Check](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/non-ascii-check.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/non-ascii-check.yml)
-[![Shell
-Check](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/shellcheck.yml)
+[![Make Project](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml)
+[![Docker Build and Push dynr-rocker [multi] (Daily)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-daily-multi-dynr-rocker.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-daily-multi-dynr-rocker.yml)
+[![Docker Build and Push [multi]](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-multi.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/docker-build-push-multi.yml)
+[![Non-ASCII Check](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/non-ascii-check.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/non-ascii-check.yml)
+[![Shell Check](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/shellcheck.yml)
 <!-- badges: end -->
 
 ## Description
