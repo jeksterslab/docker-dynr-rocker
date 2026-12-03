@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # jeksterslab/dynr-rocker
 
-Updated 2026-12-03 03:48:13 UTC.
+Updated 2026-12-03 03:50:46 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml/badge.svg)](https://github.com/jeksterslab/docker-dynr-rocker/actions/workflows/make.yml)
